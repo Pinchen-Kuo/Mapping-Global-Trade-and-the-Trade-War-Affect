@@ -16,7 +16,7 @@ Contributors: Alex Chen, Tzu-Jen Chen, Pin-Chen Kuo, Yawei Li, Deep Patel
 
 ## Project Website
 
-![Mapping Global Trade and the Trade War Affect](https://dpatel03.github.io/QST_843_Project/)
+[Mapping Global Trade and the US–China Trade War](https://dpatel03.github.io/QST_843_Project/)
 
 ## Project Overview
 
