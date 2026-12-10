@@ -14,6 +14,10 @@
 
 Contributors: Alex Chen, Tzu-Jen Chen, Pin-Chen Kuo, Yawei Li, Deep Patel
 
+## Project Website
+
+![Mapping Global Trade and the Trade War Affect](https://dpatel03.github.io/QST_843_Project/)
+
 ## Project Overview
 
 How has global trade evolved over the past three decades, and how have US sourcing patterns changed surrounding the US–China trade war?
